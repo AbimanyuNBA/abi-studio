@@ -12,25 +12,25 @@
 export const site = {
   name: "Abimanyu Narendra Berlian Amirudin",
   shortName: "Abimanyu N. B. Amirudin",
-  email: "hello@example.com", // ← ganti dengan emailmu
+  email: "abimanyuamirudin6@gmail.com", // ← ganti dengan emailmu
   resume: "/resume.pdf", // ← taruh file CV di /public/resume.pdf
   year: "2026",
-  location: "Jakarta, ID",
+  location: "Bangka Belitung, ID",
   timezone: "Asia/Jakarta",
 };
 
 export const socials = [
-  { label: "GitHub", href: "https://github.com/your-username" },
-  { label: "Instagram", href: "https://instagram.com/your-username" },
-  { label: "LinkedIn", href: "https://linkedin.com/in/your-username" },
-  { label: "Behance", href: "https://behance.net/your-username" },
+  { label: "GitHub", href: "https://github.com/AbimanyuNBA" },
+  { label: "Instagram", href: "https://instagram.com/abiiproxx" },
+  { label: "LinkedIn", href: "https://linkedin.com/in/abi-manyu-3634a729a" },
+  // { label: "Behance", href: "https://behance.net/your-username" },
 ];
 
 export const nav = [
   { id: "about", no: "01", label: "About" },
   { id: "design", no: "02", label: "Design & Events" },
   { id: "experience", no: "03", label: "Experience" },
-  { id: "projects", no: "04", label: "Projects" },
+  // { id: "projects", no: "04", label: "Projects" },
 ];
 
 /* ───────────── HERO (layar CRT) ───────────── */
@@ -47,13 +47,13 @@ export const hero = {
 
 /* ───────────── [01] ABOUT ───────────── */
 export const about = {
-  portrait: { src: "/images/profile/portrait.jpg", caption: "Abi, 2026" },
+  portrait: { src: "/images/profile/portrait.png", caption: "Abi, 2026" },
   lead:
     "Software engineering student with a designer's eye — I shape interfaces, brands and small films where the grid is strict and the grain is warm.",
   body:
-    "Based in Jakarta, rooted in Bangka Belitung. I move between Figma and Laravel, between a camera and a code editor — building web and mobile products, mentoring others in web programming, and producing media that feels considered rather than merely finished.",
+    "Based in Sungailiat, rooted in Bangka Belitung. I move between Figma and Laravel, between a camera and a code editor — building web and mobile products, mentoring others in web programming, and producing media that feels considered rather than merely finished.",
   facts: [
-    ["Based", "Jakarta, Indonesia"],
+    ["Based", "Pangkal Pinang, Kepulauan Bangka Belitung"],
     ["Origin", "Bangka Belitung"],
     ["Roles", "Freelance Web Developer · Web Programming Mentor · Media Production Specialist"],
     ["Focus", "UI/UX · Graphic Design · Web & Mobile · Photography"],
@@ -76,20 +76,21 @@ export const about = {
     "JavaScript",
     "HTML / CSS",
     "Tailwind CSS",
-    "Firebase",
-    "Git / GitHub",
     "Vercel",
+    "Photoshop",
+    "Illustrator",
+    "Lightroom"
     // tambahkan software desain lain (Photoshop, Illustrator, Lightroom, dll.)
   ],
   education: [
     {
-      period: "20XX — 20XX",
+      period: "2022 — 2025",
       school: "SMKN 1 Airgegas",
       detail: "Visual Communication Design",
       tag: "SMK",
     },
     {
-      period: "20XX — Present",
+      period: "2025 — Present",
       school: "Politeknik Manufaktur Negeri Bangka Belitung",
       detail: "Software Engineering Technology",
       tag: "Kuliah",
@@ -102,104 +103,115 @@ export const about = {
    (kategori baru otomatis jadi filter baru)
    ratio: rasio gambar, mis. "4/5", "1/1", "16/10"  */
 export const gallery = [
-  {
-    id: "g01",
-    title: "Brand Identity Study",
-    category: "Branding",
-    year: "20XX",
-    role: "Art direction, logo, collateral",
-    note: "An identity system built on a single typeface and a restrained palette.",
-    image: "/images/design/01.jpg",
-    ratio: "4/5",
-  },
+  // {
+  //   id: "g01",
+  //   title: "Brand Identity Study",
+  //   category: "Branding",
+  //   year: "20XX",
+  //   role: "Art direction, logo, collateral",
+  //   note: "An identity system built on a single typeface and a restrained palette.",
+  //   image: "/images/design/01.jpg",
+  //   ratio: "4/5",
+  // },
   {
     id: "g02",
     title: "App Interface Exploration",
-    category: "UI/UX",
-    year: "20XX",
+    categories: ["UI/UX", "Competition"],
+    year: "2026",
     role: "UI/UX design",
     note: "Mobile screens exploring rhythm, hierarchy and quiet motion.",
     image: "/images/design/02.jpg",
     ratio: "3/4",
   },
-  {
-    id: "g03",
-    title: "Poster for a Design Competition",
-    category: "Competition",
-    year: "20XX",
-    role: "Poster design",
-    note: "Made for a design competition — replace with the brief and your concept.",
-    result: "Add placement / award here",
-    image: "/images/design/03.jpg",
-    ratio: "3/4",
-  },
-  {
-    id: "g04",
-    title: "Event Visual Identity",
-    category: "Event",
-    year: "20XX",
-    role: "Committee — design & documentation",
-    note: "Key visual, signage and social templates for a campus event.",
-    image: "/images/design/04.jpg",
-    ratio: "1/1",
-  },
+  // {
+  //   id: "g03",
+  //   title: "UI/UX at Digicom National",
+  //   category: "Competition",
+  //   year: "2025",
+  //   role: "UI/UX DESIGN",
+  //   note: "Made for a design competition.",
+  //   result: "2nd",
+  //   image: "/images/design/03.jpg",
+  //   ratio: "3/4",
+  // },
+  // {
+  //   id: "g04",
+  //   title: "Event Visual Identity",
+  //   category: "Event",
+  //   year: "20XX",
+  //   role: "Committee — design & documentation",
+  //   note: "Key visual, signage and social templates for a campus event.",
+  //   image: "/images/design/04.jpg",
+  //   ratio: "1/1",
+  // },
   {
     id: "g05",
-    title: "Street Light",
+    title: "Family Photo at Taman Timah",
     category: "Photography",
-    year: "20XX",
+    year: "2026",
     role: "Photography",
     note: "Found moments, shot on the way somewhere else.",
     image: "/images/design/05.jpg",
-    ratio: "4/3",
+    ratio: "3/4",
   },
-  {
-    id: "g06",
-    title: "Book Cover Mockup",
-    category: "Branding",
-    year: "20XX",
-    role: "Cover design",
-    note: "A cover study with print grain and a soft plastic sheen.",
-    image: "/images/design/06.jpg",
-    ratio: "2/3",
-  },
+  // {
+  //   id: "g06",
+  //   title: "Book Cover Mockup",
+  //   category: "Branding",
+  //   year: "20XX",
+  //   role: "Cover design",
+  //   note: "A cover study with print grain and a soft plastic sheen.",
+  //   image: "/images/design/06.jpg",
+  //   ratio: "2/3",
+  // },
   {
     id: "g07",
-    title: "Dashboard Concept",
-    category: "UI/UX",
-    year: "20XX",
+    title: "LetMe — Peer-to-Peer Assistance App",
+    categories: ["UI/UX", "Competition"],
+    year: "2025",
     role: "UI design, prototyping",
-    note: "Data-heavy screens made calm through spacing and type.",
-    image: "/images/design/07.jpg",
+    note: "Designed an intuitive mobile interface and interactive prototype for a community help platform, focusing on effortless request posting, clear task status tracking, and trustworthy user interactions.",
+    image: "/images/design/03.jpg",
     ratio: "16/10",
   },
-  {
+{
     id: "g08",
-    title: "Competition Entry",
+    title: "Web Development Competition",
     category: "Competition",
-    year: "20XX",
-    role: "Concept, visual design",
-    note: "Another entry — add the competition name, theme and outcome.",
-    result: "Add placement / award here",
+    year: "2026",
+    role: "UI/UX Design, Frontend & Backend Development",
+    note: "The main challenge was architecting and building a responsive, functional web application under strict competition time constraints—balancing clean UI/UX aesthetics with solid performance and seamless user flow.",
+    result: "Awarded 2nd Place (Runner-Up) by successfully delivering a fully functional, responsive web prototype with intuitive navigation and high performance within the tight competition deadline.",
     image: "/images/design/08.jpg",
-    ratio: "5/4",
+    ratio: "3/4",
   },
   {
     id: "g09",
     title: "Portrait Series",
     category: "Photography",
-    year: "20XX",
+    year: "2026",
     role: "Photography, retouching",
     note: "Natural light, minimal retouching.",
     image: "/images/design/09.jpg",
     ratio: "4/5",
   },
+  {
+    id: "g10",
+    title: "Jumadi, S.Pd.",
+    category: "Photography",
+    year: "2026",
+    role: "Photography",
+    note: "Wisudawan Program Studi Bimbingan dan Konseling Islam (Bachelor of Islamic Educational Guidance and Counseling) di IAIN Syaikh Abdurrahman Siddik Bangka Belitung, Angkatan 2026.",
+    image: "/images/design/10.jpg",
+    ratio: "3/4",
+  },
+  
 ];
 
 /* ───────────── [03] EXPERIENCE ───────────── */
 export const experience = [
   {
-    period: "20XX — Present",
+    period: "2025 — 2026",
     role: "Freelance Web Developer",
     org: "Independent",
     type: "Freelance",
@@ -209,7 +221,7 @@ export const experience = [
     ],
   },
   {
-    period: "20XX — Present",
+    period: "2025",
     role: "Web Programming Mentor",
     org: "Add organisation",
     type: "Part-time",
@@ -219,7 +231,7 @@ export const experience = [
     ],
   },
   {
-    period: "20XX — Present",
+    period: "2025 — 2026",
     role: "Media Production Specialist",
     org: "Add organisation",
     type: "Freelance",

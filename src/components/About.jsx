@@ -55,7 +55,6 @@ export default function About() {
         {/* Polaroid */}
         <Reveal className="col-span-12 flex justify-center md:col-span-4 md:justify-start md:pl-4 md:pt-10">
           <figure className="polaroid w-full">
-            <BinderClip />
             <Img src={about.portrait.src} alt="Portrait of Abimanyu" ratio="4/5" label="Portrait" />
             <figcaption className="absolute inset-x-0 bottom-0 flex h-16 items-center justify-center font-script text-3xl text-ink/80">
               {about.portrait.caption}
